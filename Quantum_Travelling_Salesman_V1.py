@@ -70,9 +70,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -1908,17 +1908,17 @@ Qiskit 12 Qubits | Exact k-TSP | Closed Hamiltonian Tour
 loto7_4736_k99.csv
 VALIDACIJA | BRIER 0.0462757490
 TEST       | BRIER 0.0462781091
-NEXT       | 08 22 23 26 28 34 35
+NEXT       | 08 x 23 y 28 z 35
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | BRIER 0.0462925934
 TEST       | BRIER 0.0462801782
-NEXT       | 03 05 08 23 28 32 35
+NEXT       | 03 x 08 y 28 z 35
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | BRIER 0.0463107604
 TEST       | BRIER 0.0462885166
-NEXT       | 02 07 08 11 32 33 34
+NEXT       | 02 x 08 y 32 z 34
 
 ==================================================================
 """
